@@ -3,7 +3,7 @@ local remotes = rs.Remotes.ScriptEditor
 local blocklist = require(rs.ScriptService.ProgrammingBlocksData).BlocksList
 
 local function value(v)
-	local kinds = { string = "String", number = "Number", boolean = "Boolean" }
+	local kinds = { string = "String", number = "Number", boolean = "Bool" }
 	return { ValueType = kinds[type(v)] or typeof(v), UseVariable = false, Variable = "", Value = v }
 end
 
@@ -12,6 +12,8 @@ local function var(name)
 end
 
 local Object = workspace:WaitForChild("Script")
+ print("we got the parent")
+  warn("pls wait")
 
 local Blocks = {
 	-- These are the examples of how these blocks work.
@@ -44,8 +46,26 @@ for name, block in Blocks do
 	block.Outputs = block.Outputs or {}
 	block.ChildBlocks = block.ChildBlocks or {}
 	block.ParentBlocks = {}
-	for input in block.Inputs do
+	for input, data in block.Inputs do
 		assert(info.Inputs[input], name .. " has no input " .. input)
+		local kind = info.Inputs[input].VariableType or "Any"
+		if typeof(data.Value) == "Instance" then
+			local path = data.Value:GetFullName()
+			data.Value = data.Value == game and "game" or "game." .. path
+		end
+		if kind == "Object" then
+			if data.UseVariable then
+				data.Value = data.Variable
+				data.Variable = ""
+				data.UseVariable = false
+			end
+			data.ValueType = "Object"
+		elseif data.UseVariable then
+			data.ValueType = kind
+			data.Value = nil
+		elseif kind ~= "Any" then
+			data.ValueType = kind
+		end
 	end
 	for output in block.Outputs do
 		assert(info.Outputs[output], name .. " has no output " .. output)
