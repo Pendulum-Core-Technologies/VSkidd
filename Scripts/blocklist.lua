@@ -356,13 +356,13 @@ return {
 		DescendantRemoving = {name = "Load Plugin Data", does = "Loads a saved variable to a key using PotatoMod, useful for plugins. This variable can be accessed in any studio place. Tip: You can use Player.PotatoBlocks to see if the player has PotatoBlocks enabled, to use either this or retrostudio's save system.", inputs = {"Object"}, outputs = {"LoadedData", "Success"}},
 		ForLoop = {name = "For Loop", does = "Runs the connected blocks until Initial is equal to Maximum, while increasing Initial by Increment each time.", inputs = {"Increment", "Initial", "Maximum"}, outputs = {"Place"}},
 		GetModelThumbnail = {name = "Get Model Thumbnail", does = "Shows a picture of a model inside a GUI.", inputs = {"Gui", "Model"}, outputs = {}, guess = true},
-		GiveRetrobux = {name = "Give Retrobux", does = "Gives Retrobux to a player.", inputs = {"Amount", "Player"}, outputs = {}, guess = true},
+		GiveRetrobux = {name = "Give Retrobux", does = "Gives Retrobux to a player.", inputs = {"Amount", "Player"}, outputs = {}, guess = true}, -- troll block
 		HideLeaderboard = {name = "Compress Value", does = "Compresses a string with ZLib + Base93 libaries", inputs = {"Hide"}, outputs = {"Result"}},
 		InversePositionAndRotation = {name = "Inverse Position And Rotation", does = "Returns the inverse of a position and rotation.", inputs = {"Position", "Rotation"}, outputs = {"ResultPosition", "ResultRotation"}},
 		LegacyLeaderstatsSaverConversion = {name = "Legacy Leaderstats Saver Conversion", does = "(Yields) Loads values saved with the leaderstats saver free model", inputs = {"UserId"}, outputs = {"LoadedData", "Success"}},
 		Lerp = {name = "Lerp", does = "Returns a position and rotation interpolated between itself and a goal by the given alpha.", inputs = {"Alpha", "GoalPosition", "GoalRotation", "StartPosition", "StartRotation"}, outputs = {"ResultPosition", "ResultRotation"}},
 		MathPi = {name = "Message Out", does = "Sets the studio selection to the designated table", inputs = {}, outputs = {"Message", "MessageType"}, event = true},
-		MegaBlock = {name = "MEGA Block", does = "WARNING: Only use for EXTREME block coding!", inputs = {}, outputs = {}},
+		MegaBlock = {name = "MEGA Block", does = "WARNING: Only use for EXTREME block coding!", inputs = {}, outputs = {}}, -- editor's note (aka nexus): this is litterally just a fucking big sized comment lol
 		ModuleReturn = {name = "Module Return", does = "Returns data to the require module block.", inputs = {"Returns"}, outputs = {}},
 		NOT = {name = "NOT Gate", does = "Inverter Gate.", inputs = {"A"}, outputs = {"Result"}},
 		OR = {name = "OR Gate", does = "OR Gate.", inputs = {"A", "B"}, outputs = {"Result"}},
@@ -375,7 +375,7 @@ return {
 		RemoteFireServer = {name = "Fire Remote Event Server", does = "Fires a remote event to the server. Parameters are optional and can be used to send extra data with the event. Strings are filtered when sent from the client to server!", inputs = {"Parameter1", "Parameter2", "Parameter3", "Parameter4", "Parameter5", "RemoteEvent"}, outputs = {}},
 		RemoteRecieveClient = {name = "Receive Remote Event", does = "Executes children when a remote event is fired. Parameters are optional and can be used to send extra data with the event. Strings are filtered when sent from the client to server!", inputs = {"RemoteEvent"}, outputs = {"Parameter1", "Parameter2", "Parameter3", "Parameter4", "Parameter5"}, event = true},
 		RemoteRecieveServer = {name = "Receive Remote Event", does = "Executes children when a remote event is fired. Parameters are optional and can be used to send extra data with the event. Strings are filtered when sent from the client to server!", inputs = {"RemoteEvent"}, outputs = {"Parameter1", "Parameter2", "Parameter3", "Parameter4", "Parameter5", "Player"}, event = true},
-		ReverseMortalityEngine = {name = "Reverse Mortality Engine", does = "You can feel a small heart embedded within this block beating when you get near it.", inputs = {}, outputs = {}},
+		ReverseMortalityEngine = {name = "Reverse Mortality Engine", does = "You can feel a small heart embedded within this block beating when you get near it.", inputs = {}, outputs = {}}, -- litterally just the decompress block from what i've seen
 		SetBodyGyroDirection = {name = "Set Body Gyro Direction", does = "Sets the direction of a body gyro.", inputs = {"BodyGyro", "Rotation"}, outputs = {}},
 		SetJoinAfterMoveInstance = {name = "Export Model", does = "(Yields) Exports a object, and returns a ModelId", inputs = {"Instance"}, outputs = {"ID", "Success"}},
 		SetJoinAfterMoveTarget = {name = "Set Join After Move Target", does = "Sets which instance gets joined after moving.", inputs = {"Target"}, outputs = {}, guess = true},
