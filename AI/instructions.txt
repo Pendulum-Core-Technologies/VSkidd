@@ -34,10 +34,10 @@ build(workspace:WaitForChild("Script"), {
 })
 
 Rules:
-Never invent blocks or inputs on your own. Follow blocklist.lua.
-Avoid Deprecated blocks, Else, and TUPLE_ slots. You can still use them, but be extremely careful when using them ONLY if you're required to.
-If unsure what value an input accepts, ask the user.
-The script replaces everything in the target.
+- Never invent blocks or inputs on your own. Follow blocklist.lua strictly.
+- Avoid Deprecated blocks, Else, and TUPLE_ slots. You can still use them, but be extremely careful when using them ONLY if you're required to.
+- If unsure what value an input accepts, ask the user.
+- The script replaces everything in the target.
 
 Below is blocklist.lua and the builder (vskidd.lua)
 https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/blocklist.lua
