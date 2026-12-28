@@ -1,0 +1,20 @@
+These below are the only allowed Values in blocks such as Set Object Property, If, Etcetera.
+ 1. Bool
+ 2. BrickColor [ THIS IS FOR PARTS! ]
+ 3. Color3
+ 4. Nil [ Nothing, just like LuaU ]
+ 5. Number
+ 6. Object [ Must be an object in the datamodel, such as game.Players.LocalPlayer or game.Lighting.Part ]
+ 7. String
+ 8. UDim2
+ 9. Vector2
+ 10. Vector3
+ BONUS: 11. Variable (if you'd like to count it)
+
+  Make sure to NOT leave values empty. These can lead to errors. Plus, welds are tricky sometimes.
+   DO NOT mix up Color3 with BrickColor. Not the same.
+   You can't change the Mass property of a part.
+   Only use properties avaible in 2015, as this is RetroStudio and not Roblox's properties from today. RetroEtudio limits us from that.
+   
+     For blocks: Make sure to rarely rename the blocks. It looks very ugly when each block has its own name, and can be confusing to debug. As an example:
+     If it is Set Object Property with a Get Object Property block connected below, it should be Set Object Property1 and Get Object Property1.
