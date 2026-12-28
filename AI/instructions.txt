@@ -28,3 +28,4 @@ Keep scripts small if you can. Make sure to not make bugs.
 
 https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/build.lua
 https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/blocklist.lua
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/AI/ruleset.txt
