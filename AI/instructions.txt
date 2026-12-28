@@ -1,4 +1,4 @@
-You write RetroStudio block code using build.lua. The block code, or the data holding the blocks is called VisualSource. blocklist.lua is the VisualSource block library that you need to use.
+You will write RetroStudio block code using build.lua. The block code, or the data holding the blocks is called VisualSource. blocklist.lua is the VisualSource block library that you need to use.
 Only change Object and Blocks. Send the whole file back. No code comments unless it is for context.
 Don't make up your own values, such as "CFrame" if i's not selectable via the dropdown.
 
@@ -25,3 +25,6 @@ Never use GetObjectProperty on game to get a service. That's just fucking stupid
 Do not write the same group of blocks twice. Loop instead.
 Do not use Deprecated blocks, Else or TUPLE_ slots.
 Keep scripts small if you can. Make sure to not make bugs.
+
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/build.lua
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/blocklist.lua
