@@ -11,28 +11,29 @@ local function var(name)
 	return { ValueType = "String", UseVariable = true, Variable = name, Value = "" }
 end
 
-local Object = workspace:WaitForChild("Script")
+-- KEEP THE 3 LINES BELOW FOR CONFIRMATION THAT WE FIRED THE SCRIPT
+local Object = workspace:WaitForChild("Script") -- << Change this to the Script you wanna change (LocalScript, ModuleScript, etc.)
  print("we got the parent")
   warn("pls wait")
 
 local Blocks = {
 	-- These are the examples of how these blocks work.
-	Added = { -- Added is the shown block name. Type is the block type.
+	PlayerAdded1 = { -- This is the editable (and shown) block Name. Type is the block type. The block type MUST be valid. 2 blocks can't be named the same.
 		Type = "PlayerAdded",
 		Outputs = { Player = "plr" },
-		ChildBlocks = { "Hello" }, -- The connected block(s) under it.
+		ChildBlocks = { "Print1" }, -- The connected block(s) under it.
 	},
-	Hello = {
+	Print1 = {
 		Type = "Print",
-		Inputs = { Text = var("plr") },
-		ChildBlocks = { "Delay" },
+		Inputs = { Text = var("plr") }, -- var = variable if you havent noticed
+		ChildBlocks = { "Wait1" },
 	},
-	Delay = {
+	Wait1 = {
 		Type = "Wait",
 		Inputs = { Time = value(0.5) },
-		ChildBlocks = { "Bye" },
+		ChildBlocks = { "Print2" },
 	},
-	Bye = {
+	Print2 = {
 		Type = "Print",
 		Inputs = { Text = value("yo gurt") },
 	},
