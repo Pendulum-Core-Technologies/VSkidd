@@ -26,6 +26,6 @@ Do not write the same group of blocks twice. Loop instead.
 Do not use Deprecated blocks, Else or TUPLE_ slots.
 Keep scripts small if you can. Make sure to not make bugs.
 
-https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/build.lua
-https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/Scripts/blocklist.lua
-https://raw.githubusercontent.com/Pendulum-Core-Technologies/VSkidd/refs/heads/main/AI/ruleset.txt
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VisLib/refs/heads/main/Scripts/build.lua
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VisLib/refs/heads/main/Scripts/blocklist.lua
+https://raw.githubusercontent.com/Pendulum-Core-Technologies/VisLib/refs/heads/main/AI/ruleset.txt
